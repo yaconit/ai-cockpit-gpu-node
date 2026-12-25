@@ -29,7 +29,7 @@ cargo build --release   # 产物 target/release/gpu-node.exe
 | `GET /health` | 报活：名字 + 当前显存 |
 | `GET /vram` | 已用/总显存（MB） |
 | `GET /info` | 自报名字、ComfyUI 根目录、起停指令是否已配好、监听地址 |
-| `POST /svc` | 请求体 `{"op":"start"|"stop"}`，执行本机配好的起停指令 |
+| `POST /svc` | 请求体 `{"op":"start"}` 或 `{"op":"stop"}`，执行本机配好的起停指令，回退出码与输出 |
 
 局域网内免鉴权，只应在可信内网使用，不要把端口暴露到公网。
 
