@@ -1,0 +1,3 @@
+# GPUI 0.3 的编译期宏用到尚未稳定的特性，此子项目固定用 nightly 工具链编译。
+[toolchain]
+channel = "nightly"

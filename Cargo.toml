@@ -1,0 +1,26 @@
+[package]
+name = "gpu-node"
+version = "0.1.0"
+edition = "2021"
+
+# 算力机侧独立程序：单独编译分发，不进主 workspace 的构建链
+[workspace]
+
+[dependencies]
+gpui = "0.3.0"
+gpui_platform = "0.3.0"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+chrono = "0.4"
+
+[build-dependencies]
+embed-resource = "3"
+
+[features]
+# cargo +nightly build --features console 时会保留控制台窗口，便于看 panic 输出
+console = []
+
+[profile.release]
+strip = true
+lto = true
+opt-level = "s"

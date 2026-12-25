@@ -1,0 +1,28 @@
+// exe 内嵌图标：ID 1 的 GROUP_ICON 会被窗口图标加载路径命中（标题栏与任务栏同图标）
+1 ICON "icon.ico"
+
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+FILEOS 0x40004
+FILETYPE 0x1
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904B0"
+    BEGIN
+      VALUE "CompanyName", "AI-Cockpit"
+      VALUE "FileDescription", "GPU Compute Node Agent"
+      VALUE "FileVersion", "1.0.0.0"
+      VALUE "InternalName", "gpu-node"
+      VALUE "LegalCopyright", "AI-Cockpit"
+      VALUE "OriginalFilename", "gpu-node.exe"
+      VALUE "ProductName", "GPU Compute Node Agent"
+      VALUE "ProductVersion", "1.0.0.0"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x409, 1200
+  END
+END
